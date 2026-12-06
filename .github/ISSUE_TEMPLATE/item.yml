@@ -1,0 +1,37 @@
+# The form for a new item, made by hand on GitHub. Master copy: platform's canon/issue-template.yml.
+# The four fields are the sections `scripts/issues.py` reads (SECTIONS there, tests/test_issues.py checks they agree).
+name: Item
+description: Something to build or fix in this repo
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is wrong or missing today. One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What the builder must know. Files, commands, what was tried.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this item does not cover.
+      value: none
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: >-
+        One numbered box per criterion. Under it, how to check it and who can check it:
+        test, script, agent, human or device. Leave it empty when you don't know yet:
+        the issue gets the label needs-criteria and the criteria are written before the build.
+      value: |
+        - [ ] 1. <what is true when it is done>
+              Check: <the command to run, or what to look at and where>
+              By: test

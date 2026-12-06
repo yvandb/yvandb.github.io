@@ -22,7 +22,7 @@ One person. He cooks constantly and has done for decades.
 - 🟥 **The core is the balance of the ingredients.** The amounts, and for sauces and cooked things the
   stages it goes through. That is what a gap looks like.
 - 🟥 **Serving details are not gaps.** Ramekin size, chill time before eating, portions, plating. "You
-  do it, you eat it when you want it." Never flag them, never put them in TODO.
+  do it, you eat it when you want it." Never flag them, never put them in an issue.
 
 ## Layout
 
@@ -43,7 +43,7 @@ yvandb.github.io/
     youtube/
     web/
   docs/
-    TODO.md          # open items, with a status line each
+    features.md      # done items, with their issue number
     log.md           # what changed, current month only
     log/YYYY-MM.md   # archived months
   .claude/skills/    # fetch-recipe-source, add-recipe
@@ -156,24 +156,25 @@ stays one click away and nothing needs re-fetching.
 - **Dashes in a capture stay.** They are the author's words, which is the one exception to the rule
   below.
 
-## TODO and log
+## Issues and log
 
-`docs/TODO.md` is the backlog. `docs/log.md` is the record. Neither is indexed in `README.md`.
+The GitHub issues are the backlog: `python3 -I ~/git/personal/platform/scripts/issues.py list yvandb.github.io`.
+`docs/log.md` is the record. Neither is indexed in `README.md`.
 
-- **TODO holds three horizons:** `## Next up`, `## Planned`, `## Someday`. An item is
-  `### Title (added YYYY-MM-DD)`, a few lines of why and what it takes, then a `**Status:**` line with
-  a date. Statuses: `open`, `in progress`, `blocked`, `deferred`, `needs check`.
-- 🟥 **No Done section.** When an item is finished, delete it from TODO and append to the log.
-  `README.md` already is the list of what shipped.
-- 🟥 **An item only when Yvan asks for one.** He says "make a to-do item" or "make a ticket". What he
-  says he'll cook or do next is not an item, and a recipe imported but not yet cooked isn't either.
-  A flagged uncertainty or an unverified conversion goes in the reply: he decides if it's an item.
+- **The issue form and its labels hold the horizon and the status now.** No sections, no status lines
+  in a file.
+- 🟥 **A finished item closes its issue.** Add its entry to `docs/features.md` with the issue number
+  (`#12`) and append to the log. `README.md` already is the list of what shipped.
+- 🟥 **An item only when Yvan asks for one.** He says "make a to-do item" or "make a ticket". That is
+  `/dev-kit:issue`, a GitHub issue with acceptance criteria. What he says he'll cook or do next is not
+  an item, and a recipe imported but not yet cooked isn't either. A flagged uncertainty or an
+  unverified conversion goes in the reply: he decides if it's an item.
 - **Log entries are one per session or batch**, `## [YYYY-MM-DD] short subject` then a line per change,
   appended at the bottom. Current month only, roll the old month into `docs/log/YYYY-MM.md` when a new
   one starts.
 - 🟥 **Cooking a recipe is not a log entry.** That is a dated note inside the recipe file, and it is
   Yvan's to write.
-- **Update both when you finish work here**, same commit as the work.
+- **Update the log, and `docs/features.md` when an issue closes**, same commit as the work.
 
 ## Skills
 
