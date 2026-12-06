@@ -43,7 +43,6 @@ yvandb.github.io/
     youtube/
     web/
   docs/
-    features.md      # done items, with their issue number
     log.md           # what changed, current month only
     log/YYYY-MM.md   # archived months
   .claude/skills/    # fetch-recipe-source, add-recipe
@@ -163,8 +162,8 @@ The GitHub issues are the backlog: `python3 -I ~/git/personal/platform/scripts/i
 
 - **The issue form and its labels hold the horizon and the status now.** No sections, no status lines
   in a file.
-- 🟥 **A finished item closes its issue.** Add its entry to `docs/features.md` with the issue number
-  (`#12`) and append to the log. `README.md` already is the list of what shipped.
+- 🟥 **No Done section, no `docs/features.md`.** A finished item closes its issue and gets a line in the
+  log with its number (`#12`). `README.md` already is the list of what shipped.
 - 🟥 **An item only when Yvan asks for one.** He says "make a to-do item" or "make a ticket". That is
   `/dev-kit:issue`, a GitHub issue with acceptance criteria. What he says he'll cook or do next is not
   an item, and a recipe imported but not yet cooked isn't either. A flagged uncertainty or an
@@ -174,7 +173,7 @@ The GitHub issues are the backlog: `python3 -I ~/git/personal/platform/scripts/i
   one starts.
 - 🟥 **Cooking a recipe is not a log entry.** That is a dated note inside the recipe file, and it is
   Yvan's to write.
-- **Update the log, and `docs/features.md` when an issue closes**, same commit as the work.
+- **Update the log when you finish work here**, same commit as the work.
 
 ## Skills
 
