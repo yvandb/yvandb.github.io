@@ -12,25 +12,6 @@ what shipped.
 
 ## Next up
 
-### Judge the ultra-soft vanilla pudding (added 2026-11-22)
-`baking/vanilla_pudding.md`, first batch cooling 2026-11-22. Does 700 g milk still set, or is it
-crème anglaise.
-
-**Status:** in progress, 2026-11-22
-
-### Cook batch 2 of the belvita soft baked banana bread (added 2026-10-12)
-`baking/belvita_soft_baked_banana_bread.md` is the reworked gram version, batch 2 baking 2026-10-12.
-The 10-11 min bake comes from the chat's "max banana" column, not from the final gram table. This cook
-confirms the time and whether 150 g banana still shapes without spreading.
-
-**Status:** in progress, 2026-10-12
-
-### Cook the pear bourdaloue (added 2026-09-27)
-`baking/pear_bourdaloue.md` is imported but untested. First cook confirms the frangipane ratio and
-whether 175C fan for 40 min is right in this oven. Note goes under a dated heading in the recipe.
-
-**Status:** open, 2026-09-27
-
 ## Planned
 
 ### Exercise the web path of fetch-recipe-source (added 2026-09-27)
@@ -40,11 +21,3 @@ template are unverified. Next non-YouTube recipe import is the test.
 **Status:** open, 2026-09-27
 
 ## Someday
-
-### Re-sort the Baking section of README.md (added 2026-09-27)
-Ordering drifted. `Pâte Sablée` and `Pâte Sucrée` sit after `Pasteurized Eggs` instead of before
-`Red Velvet`, `Sandies` is above `Red Velvet`, the `Wafels` sub-list breaks the flat alphabetical run,
-and `Yogurt cake` is orphaned below it. Cosmetic, and re-sorting churns the diff, so it waits for a
-reason.
-
-**Status:** deferred, 2026-09-27

@@ -165,9 +165,9 @@ stays one click away and nothing needs re-fetching.
   a date. Statuses: `open`, `in progress`, `blocked`, `deferred`, `needs check`.
 - 🟥 **No Done section.** When an item is finished, delete it from TODO and append to the log.
   `README.md` already is the list of what shipped.
-- ✅ **File it rather than dropping it.** A flagged uncertainty, an unverified conversion, a recipe
-  imported but not yet cooked, a repo chore: these go in TODO with a status, not into a chat reply
-  that scrolls away.
+- 🟥 **An item only when Yvan asks for one.** He says "make a to-do item" or "make a ticket". What he
+  says he'll cook or do next is not an item, and a recipe imported but not yet cooked isn't either.
+  A flagged uncertainty or an unverified conversion goes in the reply: he decides if it's an item.
 - **Log entries are one per session or batch**, `## [YYYY-MM-DD] short subject` then a line per change,
   appended at the bottom. Current month only, roll the old month into `docs/log/YYYY-MM.md` when a new
   one starts.
